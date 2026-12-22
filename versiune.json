@@ -1,9 +1,9 @@
 {
-  "versiune": "2.2.2",
+  "versiune": "2.2.3",
   "data": "2026-12-22",
-  "descarcare": "https://fiscradar.ro/descarcare/Instalare-FiscRadar-2-2-2.exe",
-  "marime": 2127360,
-  "amprenta": "1e9b42a50f2cc6299de618de19b00be493cc3596d867f7576f2160dabc394210",
-  "nota": "Reparat: pe unele calculatoare apărea «Fișierul de licență nu are formatul așteptat», din cauza acordului de licență lăsat de instalator lângă programe. Acordul s-a redenumit și nu mai e confundat cu o licență.",
-  "semnatura": "qOqQzAmYpbZDFnN5mxs0GzWGaEFkrNHCryWnL86RiQiU3wSQDD+VqXNwJLDIHX1yfZSez3dCRa/gg1HajYWcYxnNCK6OVBoUhAXP9FDfznoVQpr5M+q0FMBgCm9pHL/SQaK3iuY27ditV0c65+60PYWbX1M+Lp7OM7sxEkOOFPMGjBjOjyljWVMWAMJlcBeAADULEjJ4gdo/e8rHrLBmDSX3bSfW3EzsYCAJYAeUTWaUpQOTjSrsxAuwJV1+6ccIiCTZlFPYGJr4GDKpAickVpyYY1zfqY+GjsAfNjcYlv+v4jQiZoWyr9DVGRD36QVNGU7a+Nkp88hxQq+BYPz0Xg=="
+  "descarcare": "https://fiscradar.ro/descarcare/Instalare-FiscRadar-2-2-3.exe",
+  "marime": 2129408,
+  "amprenta": "386c74ab63d7cc5617cf973583e89836c13f94c90582c0473cc6c281309b3ebc",
+  "nota": "S-au remediat problemele de conexiune cu ANAF.",
+  "semnatura": "TW7yG1IhiR1kyD73zAEUQIzSK4Ykp84pe+CjN443ToQPEZfmTSYcFERhk+uamaKVg9qY/e1IN0RfyLieBJ4tTLeztJEYU80pcfLvFVeCrErne1Gv2j7l4FPGdsBQp3i7UVuL3VsRp+gDbKUas6BT71AIjTKFsW6TFJyEGNxmKMiBkcmoGkO+ARbQroQPb0FL2R+8cBkdyLo2uyqMXHfA9D7z1n6Ks+xmrwUOwYRIICnhtmfunyaR7qffpPfmHElQpS1dY0z68mQqw+BrzrcjdZXYvdT5D17FzirQ6hEfvhkdexe42A3M1iev5CJr4mGsDUsY8vLBiAi0tpwzKR74oA=="
 }
