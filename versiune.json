@@ -1,9 +1,9 @@
 {
   "versiune": "2.2.3",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "descarcare": "https://fiscradar.ro/descarcare/Instalare-FiscRadar-2-2-3.exe",
-  "marime": 2129408,
-  "amprenta": "386c74ab63d7cc5617cf973583e89836c13f94c90582c0473cc6c281309b3ebc",
-  "nota": "S-au remediat problemele de conexiune cu ANAF.",
-  "semnatura": "TW7yG1IhiR1kyD73zAEUQIzSK4Ykp84pe+CjN443ToQPEZfmTSYcFERhk+uamaKVg9qY/e1IN0RfyLieBJ4tTLeztJEYU80pcfLvFVeCrErne1Gv2j7l4FPGdsBQp3i7UVuL3VsRp+gDbKUas6BT71AIjTKFsW6TFJyEGNxmKMiBkcmoGkO+ARbQroQPb0FL2R+8cBkdyLo2uyqMXHfA9D7z1n6Ks+xmrwUOwYRIICnhtmfunyaR7qffpPfmHElQpS1dY0z68mQqw+BrzrcjdZXYvdT5D17FzirQ6hEfvhkdexe42A3M1iev5CJr4mGsDUsY8vLBiAi0tpwzKR74oA=="
+  "marime": 2136064,
+  "amprenta": "38d15d4e42193d64704f2a1b151bab6933c3fe4dd99fad648078d4117b040eab",
+  "nota": "S-a corectat o eroare la dezinstalarea aplicației.",
+  "semnatura": "JO+FJDJJ9YFaFTm6H0QI108i5+SaalyHa2Ov19bRMsyRaJbVik2RsazyD8CI+moitS1dcaVDRFAILXBPjyOffy1n4z5RNh/nEMZ7Q7stf9z1yM2b9xVXu1P/M1az7r9lUmLOX4YB6gZvKRwkI/3zaoI7QzVSPahfr2ojYkwLlrR4+7A0kL7K7qGgwYjUlZWUigjc+81103C9gPSkieNwg1uvjXRvAGlOqpm/pZjFCfIxCUV99aW5XrTA/AcrpMIaH6dWmtg+uYswIPSlPOb64Y0re9dq+b6PI+UrX6VtoAh23Al3CBhcInk+mPKYCNaTSWRfEDmrtpGoadJnONOwDw=="
 }
