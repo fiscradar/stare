@@ -1,9 +1,9 @@
 {
-  "versiune": "2.2.4",
-  "data": "2026-12-23",
-  "descarcare": "https://fiscradar.ro/descarcare/Instalare-FiscRadar-2-2-4.exe",
-  "marime": 2146304,
-  "amprenta": "0163c418eff8ed6792993fdb00883bae9d53b4d5d113904242ff741c13dcef21",
-  "nota": "Programele se închid complet și după lucrul cu tokenul. Poți anula o verificare aflată în curs. Instalarea se oprește dacă alegi Nu.",
-  "semnatura": "FZSWm20++ixMtYxWF4U3dM0qxDz4sjkJU3mlHnZXxG4HNgzf4aaC+K317oZM2eEu3Q0Sy1vEG4lRyV1Z8mGlM9PPHQePWJxar6hxrJukun93scbpr9q90j9evuPjn1KlhqbL+hOUyzvpbxeCK76Z/sldePoRG3+hkcvdXhko9zKCcfXZc8soc+Qj3LOvISGvcZRJFc+dz0ZSivxgy2t2dOEfT3Hj376UbN1OX91GaX0EJ922+k9SX6JgQGpVmkV+P2TN0hLTRGJgB20I2vOYGyrUk9Pf394iKLR8xi0ruEsYu0M79CAUbh8RDOK2LM2q3HwvRhlvnNbv3TRyumQKZA=="
+  "versiune": "2.3.0",
+  "data": "2026-12-24",
+  "descarcare": "https://fiscradar.ro/descarcare/Instalare-FiscRadar-2-3-0.exe",
+  "marime": 2278400,
+  "amprenta": "d947a290b78fa1ba00d27669b56e86151ccf0ac8a2277614a86312b137ec1c8b",
+  "nota": "S-a creat posibilitatea stergerii opționale a datelor.",
+  "semnatura": "Mu/jVbz3nrXSc1TWz17C6GDHUXoc3E/AeIyQNhQaedyMBTxhIn25OAPzy2dltgK+lGYPOqk7vUu59LktlvpvdZff89EsjN27UdKccMN6SeKmMRt4G4fXcU9S0M1t4r3s5Fq4ip8hR2p7PDqU0lHnae2zQA8nDqNGSA1sbVnV4h76ZrjU5BG45Rk2o6iA//ITw98AiajZGmADyXKP3Nt2xvXkikU2Pnjp2pTXE61HlHnLI7pKzHR9Dptm22QCThHnre+D/2qcvzkkLloaCPe+yGoiRzCVYCUSWSmK8rNP+oOPhIH8PSX2iQbr/R7rN3WVPNUgjmYA2zovvD/C0vFg9g=="
 }
