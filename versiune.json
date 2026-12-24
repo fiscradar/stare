@@ -1,9 +1,9 @@
 {
-  "versiune": "2.3.0",
+  "versiune": "2.4.0",
   "data": "2026-12-24",
-  "descarcare": "https://fiscradar.ro/descarcare/Instalare-FiscRadar-2-3-0.exe",
-  "marime": 2278400,
-  "amprenta": "d947a290b78fa1ba00d27669b56e86151ccf0ac8a2277614a86312b137ec1c8b",
-  "nota": "S-a creat posibilitatea stergerii opționale a datelor.",
-  "semnatura": "Mu/jVbz3nrXSc1TWz17C6GDHUXoc3E/AeIyQNhQaedyMBTxhIn25OAPzy2dltgK+lGYPOqk7vUu59LktlvpvdZff89EsjN27UdKccMN6SeKmMRt4G4fXcU9S0M1t4r3s5Fq4ip8hR2p7PDqU0lHnae2zQA8nDqNGSA1sbVnV4h76ZrjU5BG45Rk2o6iA//ITw98AiajZGmADyXKP3Nt2xvXkikU2Pnjp2pTXE61HlHnLI7pKzHR9Dptm22QCThHnre+D/2qcvzkkLloaCPe+yGoiRzCVYCUSWSmK8rNP+oOPhIH8PSX2iQbr/R7rN3WVPNUgjmYA2zovvD/C0vFg9g=="
+  "descarcare": "https://fiscradar.ro/descarcare/Instalare-FiscRadar-2-4-0.exe",
+  "marime": 2281984,
+  "amprenta": "7513bf11fb9c9e870d7ee1857e91be1cda9c8f47314c8892a31d204a263d464f",
+  "nota": "Buton nou de verificare a actualizărilor direct din program, plus un acord de licență mai clar.",
+  "semnatura": "fs4SNeJ47ExtAMmuTVyZPKzszNqjrBEFk7BVHIhisEhpkSubjDB0YjoWY6PwDldedyFdAWOKAxyC0nhAPhNADZqrscHJAMX5dNw8IWbLcmtXwH6zqeFQopmSF7gPUayJyxzo8TsXhXNk2CGaST7GrxO4Ksb2aaxlXph6DDuuNlNupkx+bXB9P8Ip/eu6UuvdVOzKcv7b8wr6bhagk7ELV8PZYoHwDVmt/5aYCUVddixcdEerofM23HjCyB6HobpcHDtxmhk4B09JbiSqH3tKy8mNun+XW+e8Dsumt02j5JwbNJnDjTs9SgthQ5yDAdCkruHPKye+KlO+xz0SGp9JGQ=="
 }
